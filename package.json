@@ -1,0 +1,14 @@
+{
+	"name": "monorepo",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"dev": "npm --prefix app/web run dev",
+		"build": "npm --prefix app/web run build",
+		"start": "npm --prefix app/web run start",
+		"lint": "npm --prefix app/web run lint"
+	},
+	"workspaces": [
+		"app/*"
+	]
+}
